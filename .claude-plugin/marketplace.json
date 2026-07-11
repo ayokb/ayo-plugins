@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "ayo-plugins",
+  "owner": { "name": "Ayo", "email": "ayo.kb9@icloud.com" },
+  "description": "Ayos persönliche Skills – einmal pflegen, in Claude Code und Cowork nutzen",
+  "plugins": [
+    {
+      "name": "deep-thinking",
+      "source": "./plugins/deep-thinking",
+      "description": "Strukturierter Tiefdenk-Modus für komplexe Probleme (Abi-Vorbereitung, Physik, Mathe, Philosophie, Entscheidungen)",
+      "keywords": ["thinking", "analysis", "abitur", "learning"]
+    },
+    {
+      "name": "humanizer",
+      "source": { "source": "github", "repo": "blader/humanizer" },
+      "description": "Remove signs of AI-generated writing from text",
+      "license": "MIT"
+    }
+  ]
+}
