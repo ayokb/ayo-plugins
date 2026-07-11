@@ -15,6 +15,12 @@
       "source": { "source": "github", "repo": "blader/humanizer" },
       "description": "Remove signs of AI-generated writing from text",
       "license": "MIT"
+    },
+    {
+      "name": "marketplace-manager",
+      "source": "./plugins/marketplace-manager",
+      "description": "Fügt neue GitHub-Plugins/Skills zum Marketplace hinzu und gibt die Einricht-Anleitung für Claude Code und Cowork aus",
+      "keywords": ["workflow", "plugins", "marketplace"]
     }
   ]
 }
