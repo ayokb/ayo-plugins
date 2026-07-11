@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "marketplace-manager",
+  "description": "Workflow: neue GitHub-Plugins/Skills in Ayos ayo-plugins-Marketplace eintragen, inkl. Schritt-fuer-Schritt-Anleitung fuer Claude Code und Cowork.",
+  "author": { "name": "Ayo" }
+}
