@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "deep-thinking",
+  "description": "Strukturierter Tiefdenk-Modus für komplexe Probleme, bei denen schnelle Antworten nicht reichen.",
+  "author": { "name": "Ayo" }
+}
