@@ -21,6 +21,12 @@
       "source": "./plugins/marketplace-manager",
       "description": "Fügt neue GitHub-Plugins/Skills zum Marketplace hinzu und gibt die Einricht-Anleitung für Claude Code und Cowork aus",
       "keywords": ["workflow", "plugins", "marketplace"]
+    },
+    {
+      "name": "earshot",
+      "source": { "source": "github", "repo": "Leonxlnx/earshot" },
+      "description": "Sound effects from a request in words: interface sounds, foley, ambience, game and film sounds, computed locally (CPU only)",
+      "license": "MIT"
     }
   ]
 }
