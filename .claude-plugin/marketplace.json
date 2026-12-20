@@ -1,18 +1,29 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
   "name": "ayo-plugins",
-  "owner": { "name": "Ayo", "email": "ayo.kb9@icloud.com" },
+  "owner": {
+    "name": "Ayo",
+    "email": "ayo.kb9@icloud.com"
+  },
   "description": "Ayos persönliche Skills – einmal pflegen, in Claude Code und Cowork nutzen",
   "plugins": [
     {
       "name": "deep-thinking",
       "source": "./plugins/deep-thinking",
       "description": "Strukturierter Tiefdenk-Modus für komplexe Probleme (Abi-Vorbereitung, Physik, Mathe, Philosophie, Entscheidungen)",
-      "keywords": ["thinking", "analysis", "abitur", "learning"]
+      "keywords": [
+        "thinking",
+        "analysis",
+        "abitur",
+        "learning"
+      ]
     },
     {
       "name": "humanizer",
-      "source": { "source": "github", "repo": "blader/humanizer" },
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      },
       "description": "Remove signs of AI-generated writing from text",
       "license": "MIT"
     },
@@ -20,12 +31,28 @@
       "name": "marketplace-manager",
       "source": "./plugins/marketplace-manager",
       "description": "Fügt neue GitHub-Plugins/Skills zum Marketplace hinzu und gibt die Einricht-Anleitung für Claude Code und Cowork aus",
-      "keywords": ["workflow", "plugins", "marketplace"]
+      "keywords": [
+        "workflow",
+        "plugins",
+        "marketplace"
+      ]
     },
     {
       "name": "earshot",
-      "source": { "source": "github", "repo": "Leonxlnx/earshot" },
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/earshot"
+      },
       "description": "Sound effects from a request in words: interface sounds, foley, ambience, game and film sounds, computed locally (CPU only)",
+      "license": "MIT"
+    },
+    {
+      "name": "social-media-skills",
+      "source": {
+        "source": "github",
+        "repo": "social-media-skills/skills"
+      },
+      "description": "106 Social-Media-Skills: TikTok-Wachstum, Hooks, Captions, A/B-Tests, Auswertung, Recycling, Planung",
       "license": "MIT"
     }
   ]
