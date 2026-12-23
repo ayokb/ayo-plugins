@@ -12,8 +12,9 @@ Ayos zentrale Verteilstelle ist `github.com/ayokb/ayo-plugins` (Marketplace-Name
 1. **Ziel-Repo prüfen** (via raw.githubusercontent.com): Hat es `.claude-plugin/plugin.json`?
    - **Ja** → nur Eintrag in `.claude-plugin/marketplace.json` ergänzen: `{"name": "<name>", "source": {"source": "github", "repo": "<owner>/<repo>"}, "description": "..."}`
    - **Nein** (nackter Skill) → SKILL.md kopieren nach `plugins/<name>/skills/<name>/SKILL.md` und `plugins/<name>/.claude-plugin/plugin.json` anlegen (Muster: deep-thinking), marketplace.json-Eintrag mit `"source": "./plugins/<name>"`
-2. **Committen/pushen** — per GitHub-Web-Editor (Browser-Tools) wenn möglich, sonst dem User fertige Dateiinhalte geben.
-3. **Verifizieren**: raw-URL der marketplace.json laden und JSON prüfen.
+2. **README ergänzen**: das Plugin in `README.md` unter „Einbinden“ (`/plugin install <name>@ayo-plugins`) und unter „Inhalt“ (eigene oder externe Plugins) aufnehmen. Marketplace-Einträge einheitlich halten: deutsche Beschreibung, `keywords`, bei externen Plugins `license`.
+3. **Committen/pushen** — per GitHub-Web-Editor (Browser-Tools) wenn möglich, sonst dem User fertige Dateiinhalte geben.
+4. **Verifizieren**: raw-URL der marketplace.json laden und JSON prüfen.
 
 ## Danach IMMER diese Anleitung ausgeben
 

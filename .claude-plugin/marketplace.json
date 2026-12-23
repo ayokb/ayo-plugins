@@ -24,8 +24,13 @@
         "source": "github",
         "repo": "blader/humanizer"
       },
-      "description": "Remove signs of AI-generated writing from text",
-      "license": "MIT"
+      "description": "Entfernt typische Merkmale von KI-Texten, damit sie natürlich und menschlich klingen",
+      "license": "MIT",
+      "keywords": [
+        "writing",
+        "text",
+        "editing"
+      ]
     },
     {
       "name": "marketplace-manager",
@@ -43,8 +48,13 @@
         "source": "github",
         "repo": "Leonxlnx/earshot"
       },
-      "description": "Sound effects from a request in words: interface sounds, foley, ambience, game and film sounds, computed locally (CPU only)",
-      "license": "MIT"
+      "description": "Erzeugt Soundeffekte aus einer Beschreibung (Interface-Sounds, Geräusche, Atmo, Game- und Film-Sounds), lokal, nur CPU",
+      "license": "MIT",
+      "keywords": [
+        "audio",
+        "sound",
+        "sfx"
+      ]
     },
     {
       "name": "social-media-skills",
@@ -53,7 +63,13 @@
         "repo": "social-media-skills/skills"
       },
       "description": "106 Social-Media-Skills: TikTok-Wachstum, Hooks, Captions, A/B-Tests, Auswertung, Recycling, Planung",
-      "license": "MIT"
+      "license": "MIT",
+      "keywords": [
+        "social-media",
+        "tiktok",
+        "content",
+        "analytics"
+      ]
     }
   ]
 }
