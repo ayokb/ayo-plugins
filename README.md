@@ -12,6 +12,8 @@ Persönlicher Plugin-Marketplace: einmal pflegen, überall nutzen.
 /plugin install humanizer@ayo-plugins
 /plugin install earshot@ayo-plugins
 /plugin install social-media-skills@ayo-plugins
+/plugin install youtube-agent@ayo-plugins
+/plugin install hyperframes@ayo-plugins
 ```
 
 **Cowork / Claude Desktop:**
@@ -27,6 +29,8 @@ Customize → Plugins → „+“ → Add marketplace → Add from a repository 
 - `humanizer` (`blader/humanizer`): entfernt typische Merkmale von KI-Texten
 - `earshot` (`Leonxlnx/earshot`): erzeugt Soundeffekte aus einer Beschreibung, lokal, nur CPU
 - `social-media-skills` (`social-media-skills/skills`): 106 Social-Media-Skills für TikTok-Wachstum, Hooks, Captions, A/B-Tests, Auswertung und Planung
+- `youtube-agent` (`Jakeschincariol/youtube-agent-skill`): 11 YouTube-Skills für Skripte, Hooks, Titel + Thumbnails, Kapitel, SEO, Shorts und Auswertung
+- `hyperframes` (`heygen-com/hyperframes`): Videos aus HTML bauen und rendern, mit GSAP-Animationen und Untertiteln
 
 ## Aktualisieren
 
