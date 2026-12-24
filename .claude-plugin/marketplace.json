@@ -70,6 +70,38 @@
         "content",
         "analytics"
       ]
+    },
+    {
+      "name": "youtube-agent",
+      "source": {
+        "source": "github",
+        "repo": "Jakeschincariol/youtube-agent-skill"
+      },
+      "description": "11 YouTube-Skills: Skripte mit bewerteten Hooks, Titel + Thumbnail als Paar, Schnittliste, Zuschauerbindung auswerten, Shorts finden, Kapitel, SEO, Kommentare, Wochenplan",
+      "license": "MIT",
+      "keywords": [
+        "youtube",
+        "shorts",
+        "thumbnails",
+        "titles",
+        "retention"
+      ]
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      },
+      "description": "Videos aus HTML bauen und rendern: GSAP-Animationen, Untertitel, Overlays, Voiceover, CLI (von HeyGen)",
+      "license": "Apache-2.0",
+      "keywords": [
+        "video",
+        "animation",
+        "html",
+        "gsap",
+        "captions"
+      ]
     }
   ]
 }
