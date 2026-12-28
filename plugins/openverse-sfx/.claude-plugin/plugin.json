@@ -1,0 +1,16 @@
+{
+  "name": "openverse-sfx",
+  "version": "1.0.0",
+  "description": "Echte, frei nutzbare Geräusche und Musik für Videos über Openverse: suchen, laden, Quellen notieren, auf den Takt schneiden, Lautstärke messen",
+  "author": {
+    "name": "farizanjum (Varnan-Tech)"
+  },
+  "homepage": "https://github.com/Varnan-Tech/opendirectory/tree/main/skills/openverse-sfx",
+  "license": "MIT",
+  "keywords": [
+    "audio",
+    "sfx",
+    "music",
+    "video"
+  ]
+}
