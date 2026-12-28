@@ -102,6 +102,36 @@
         "gsap",
         "captions"
       ]
+    },
+    {
+      "name": "hallmark",
+      "source": {
+        "source": "github",
+        "repo": "Nutlope/hallmark"
+      },
+      "description": "Design-Skill gegen den typischen KI-Look: eigene Richtung pro Website, viele Themes, Prüfregeln und ein Checker",
+      "license": "MIT",
+      "keywords": [
+        "design",
+        "website",
+        "ui",
+        "anti-ai-slop"
+      ]
+    },
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      },
+      "description": "Eigenständige Websites statt generischer KI-Seiten: Gestaltungsrichtung, klare Texte und Prüfung im Browser",
+      "license": "MIT",
+      "keywords": [
+        "design",
+        "frontend",
+        "website",
+        "copywriting"
+      ]
     }
   ]
 }

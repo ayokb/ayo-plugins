@@ -14,6 +14,8 @@ Persönlicher Plugin-Marketplace: einmal pflegen, überall nutzen.
 /plugin install social-media-skills@ayo-plugins
 /plugin install youtube-agent@ayo-plugins
 /plugin install hyperframes@ayo-plugins
+/plugin install hallmark@ayo-plugins
+/plugin install taste-skill@ayo-plugins
 ```
 
 **Cowork / Claude Desktop:**
@@ -31,6 +33,8 @@ Customize → Plugins → „+“ → Add marketplace → Add from a repository 
 - `social-media-skills` (`social-media-skills/skills`): 106 Social-Media-Skills für TikTok-Wachstum, Hooks, Captions, A/B-Tests, Auswertung und Planung
 - `youtube-agent` (`Jakeschincariol/youtube-agent-skill`): 11 YouTube-Skills für Skripte, Hooks, Titel + Thumbnails, Kapitel, SEO, Shorts und Auswertung
 - `hyperframes` (`heygen-com/hyperframes`): Videos aus HTML bauen und rendern, mit GSAP-Animationen und Untertiteln
+- `hallmark` (`Nutlope/hallmark`): Design-Skill gegen den typischen KI-Look, mit Themes, Prüfregeln und Checker
+- `taste-skill` (`Leonxlnx/taste-skill`): eigenständige Websites statt generischer KI-Seiten, dazu ein Skill für klare Texte
 
 ## Aktualisieren
 
