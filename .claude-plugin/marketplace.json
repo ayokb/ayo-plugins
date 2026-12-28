@@ -48,12 +48,26 @@
         "source": "github",
         "repo": "Leonxlnx/earshot"
       },
-      "description": "Erzeugt Soundeffekte aus einer Beschreibung (Interface-Sounds, Geräusche, Atmo, Game- und Film-Sounds), lokal, nur CPU",
+      "description": "Zwei Ton-Skills: earshot erzeugt und prüft Soundeffekte (lokal, nur CPU), real-sound vertont Videos mit echten, lizenzierten Aufnahmen",
       "license": "MIT",
       "keywords": [
         "audio",
         "sound",
-        "sfx"
+        "sfx",
+        "real-sound",
+        "video"
+      ]
+    },
+    {
+      "name": "openverse-sfx",
+      "source": "./plugins/openverse-sfx",
+      "description": "Echte, frei nutzbare Geräusche und Musik für Videos über Openverse: suchen, laden, Quellen notieren, auf den Takt schneiden, Lautstärke messen",
+      "license": "MIT",
+      "keywords": [
+        "audio",
+        "sfx",
+        "music",
+        "video"
       ]
     },
     {
